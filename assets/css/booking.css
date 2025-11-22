@@ -1,0 +1,9 @@
+#product-booking-calendar {
+    max-width: 100%;
+    margin: 20px 0;
+}
+.productbooking-tooltip {
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 5px;
+}

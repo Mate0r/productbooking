@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>productbooking</name>
+    <displayName><![CDATA[Product Booking]]></displayName>
+    <version>1.0.0</version>
+    <author><![CDATA[Your Name]]></author>
+    <description><![CDATA[Allows customers to book products with date selection.]]></description>
+    <tab>administration</tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <ps_versions_compliancy>
+        <min>1.7.8.0</min>
+        <max>9.9.9.9</max>
+    </ps_versions_compliancy>
+    <bootstrap>true</bootstrap>
+</module>
